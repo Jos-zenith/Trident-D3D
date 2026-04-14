@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trident3D Rural Climate Intelligence</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <h1>Rural Climate Intelligence</h1>
+        <p>DiCRA-anchored, decision-ready risk insights for farmers, finance and policy teams.</p>
+      </header>
+
+      <section class="panel">
+        <h2>API Status</h2>
+        <button id="health-btn" type="button">Check Backend Health</button>
+        <pre id="health-output">Click to test /health endpoint.</pre>
+      </section>
+
+      <section class="panel">
+        <h2>Dataset Catalog</h2>
+        <button id="catalog-btn" type="button">Load Catalog</button>
+        <ul id="catalog-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

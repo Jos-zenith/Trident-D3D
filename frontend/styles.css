@@ -1,0 +1,77 @@
+:root {
+  --bg: #f3f7f1;
+  --surface: #ffffff;
+  --text: #1f2a1f;
+  --muted: #4f5b4f;
+  --accent: #1f7a4d;
+  --accent-2: #0c5f87;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 10%, #e9f7f0, var(--bg));
+}
+
+.app-shell {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #d7f0e3, #e5f2f9);
+  border: 1px solid #c9dfd1;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid #dfe5df;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+p {
+  color: var(--muted);
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #ffffff;
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+}
+
+pre {
+  background: #f7faf7;
+  border: 1px solid #e2e8e2;
+  border-radius: 10px;
+  padding: 0.7rem;
+  overflow-x: auto;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+@media (max-width: 600px) {
+  .app-shell {
+    padding: 0.8rem;
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dicra-core",
+    "name": "DiCRA Core Rural Climate Risk Dataset",
+    "owner": "NABARD",
+    "format": "api",
+    "status": "planned",
+    "access": "public_or_authorized"
+  },
+  {
+    "id": "imd-observations",
+    "name": "IMD Weather Station Observations",
+    "owner": "IMD",
+    "format": "csv_api",
+    "status": "planned",
+    "access": "public"
+  },
+  {
+    "id": "isro-earth-observation",
+    "name": "ISRO EO Derived Layers",
+    "owner": "ISRO",
+    "format": "raster_api",
+    "status": "planned",
+    "access": "public"
+  }
+]
